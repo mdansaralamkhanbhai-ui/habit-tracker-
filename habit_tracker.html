@@ -15,6 +15,13 @@ button,input{font:inherit}button{cursor:pointer;border:0;color:inherit}.app{max-
 @media(min-width:560px){.overlay{align-items:center}.modal{border-radius:24px}.app{padding-top:32px}.top h1{font-size:32px}}
 </style>
 </head>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+  </script>
 <body>
 <main class="app">
   <header class="top">
