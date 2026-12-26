@@ -5,7 +5,7 @@ self.addEventListener("install", event => {
     caches.open(CACHE_NAME).then(cache =>
       cache.addAll([
         "./",
-        "./habit_tracker.html",
+        "./Habit_Tracker_Firebase.html",
         "./manifest.json"
       ])
     )
