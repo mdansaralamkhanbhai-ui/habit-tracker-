@@ -4,7 +4,7 @@
   "name": "Habit Tracker",
   "short_name": "Habit",
   "description": "Track your daily habits and weekly progress.",
-  "start_url": "."start_url": "./Habit_Tracker_Firebase.html",
+  "start_url": "start_url": "./Habit_Tracker_Firebase.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#111827",
